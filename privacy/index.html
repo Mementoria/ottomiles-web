@@ -201,9 +201,10 @@
           list requests tiles for each block with a map as its row comes into view, and again if it
           scrolls back (your iPhone may reuse tiles it has already loaded). With Pro, opening a
           block’s stop list also shows a small map of each stop. For those, your iPhone requests
-          close-up imagery for the whole area the block’s stops covered, rounded out to a
-          kilometre or more, all at once, and cuts each stop’s map from it. Esri sees that area,
-          but not where in it you stopped.
+          close-up imagery for the whole area the block’s stops covered, rounded out to about a
+          kilometre, all at once, and cuts each stop’s map from it. If that area is too
+          wide, it requests only the part with the most deliveries, and the other stops get no
+          map. Esri sees the area requested, but not where in it you stopped.
         </li>
         <li>
           <strong>Address search.</strong> Address search is powered by Apple Maps: the address
