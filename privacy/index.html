@@ -500,9 +500,10 @@
 
       <h2>8. Protecting our services</h2>
       <p>
-        OttoMiles uses Firebase App Check to help verify requests. This check can start
-        when you open the app, even while signed out. It can involve sending verification
-        information to Apple and Google and sending a token with requests to Firebase.
+        OttoMiles uses Firebase App Check to help verify requests. This check runs when a
+        request to Firebase needs it, such as when you sign in or open the app while signed
+        in. It can involve sending verification information to Apple and Google and sending
+        a token with requests to Firebase.
         App verification is separate from crash sharing and Pro sync.
         See <a href="https://firebase.google.com/support/privacy">Firebase’s privacy information</a>.
       </p>
@@ -554,8 +555,8 @@
         <li>Account data (Sections 4 and 5), including stop analysis and place-lookup results, is kept while your account exists, unless you delete a block. If your Pro subscription lapses, sync stops but your cloud copy is kept so re-subscribing picks up where you left off.</li>
         <li>If you delete a block while you have Pro, we delete its synced copy, its trip and its
           place-lookup results. We keep only its ID and the time it was deleted, so another device
-          can’t bring it back. Without Pro, the synced copy stays until sync resumes or you delete
-          your account.</li>
+          can’t bring it back. Without Pro, all of these stay on our servers until sync
+          resumes on the device you deleted the block from, or you delete your account.</li>
         <li>Our server holds stop coordinates only while it processes place lookups.</li>
         <li>Feedback log bundles become eligible for deletion after 30 days. Google begins
           deleting crash reports after 90 days. We keep other feedback records until you
