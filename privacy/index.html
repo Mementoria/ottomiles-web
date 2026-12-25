@@ -6,7 +6,7 @@
     <title>OttoMiles — Privacy Policy</title>
     <meta
       name="description"
-      content="How OttoMiles handles your data: the free tier keeps everything on your device; Pro syncs your records and stop analysis to our servers, never your stop locations. What we collect, why, and how to delete it."
+      content="OttoMiles tracks miles on your iPhone. Learn what Apple Maps receives as you search, what Pro syncs, and what you can choose to send to support."
     />
     <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
@@ -144,22 +144,26 @@
       </nav>
 
       <h1>Privacy Policy</h1>
-      <p class="meta">Last updated December 24, 2026</p>
+      <p class="meta">Last updated December 25, 2026</p>
 
       <div class="callout">
         <p>
-          <strong>The short version.</strong> On the free tier, OttoMiles never receives your
-          location, your trips, or your earnings. All of it stays on your iPhone. If you sign in
-          and subscribe to Pro, your records sync to our servers so they follow you across devices.
-          That includes Otto’s analysis of each stop (when it happened, how long it took, delivery
-          or personal), but never the stop’s location. Pro also looks up what kind of place each
-          stop was, which you can turn off. Raw GPS traces are never uploaded. We combine Pro
-          drivers’ stop analysis into station statistics that never include locations. The maps and
-          place names on your blocks come from Esri and Apple, requested directly from your iPhone.
-          We never receive those requests. They carry neither your route line nor a stop’s exact
-          location, though they show the provider roughly where a route went, and, as with any
-          network request, your IP address. We do not
-          run analytics, we do not show ads, and we do not sell or share your data.
+          <strong>The short version.</strong> On the free plan you can track miles, log earnings and
+          see route outlines on your iPhone. Signing in alone doesn’t back up those records to
+          OttoMiles. With Pro, your records sync across devices.
+        </p>
+        <p>
+          <strong>When you search for an address on any plan,</strong> Apple Maps receives what
+          you type, including partial text, and a rough location to rank nearby matches.
+          With Pro, <strong>Connected maps</strong> loads map imagery and asks Apple for the names
+          of areas near your stops. <strong>Place lookups</strong> sends your stop locations to our
+          server, which asks a mapping service, Geoapify, what kind of place each one is. You can
+          turn off each one in Settings.
+        </p>
+        <p>
+          Crash sharing is off by default. You decide what to attach to a support report.
+          Logs can include precise GPS history. You choose separately whether AI helps route the report.
+          We don’t sell your data or show ads.
         </p>
       </div>
 
@@ -176,67 +180,35 @@
         <a href="mailto:privacy@ottomiles.app">privacy@ottomiles.app</a>
       </address>
 
-      <h2>2. Free tier: everything stays on your device</h2>
+      <h2>2. Tracking, address search and maps</h2>
       <p>
-        OttoMiles measures your delivery and rideshare miles using your iPhone’s location and
-        motion sensors, and lets you log blocks, earnings, and expenses. Without an account, all
-        of that data is stored only on your device. We have no server that receives it, and no
-        way to see it. Deleting the app deletes it.
+        Your iPhone uses location and motion sensors to measure your miles. You can log
+        blocks, earnings and expenses and see your route outlines without Pro. These records
+        stay on your device while you use the free tier, unless you export them or choose to
+        share information with support. Device backups are covered in Section 3. If you had
+        Pro before, Section 11 explains what happens to the copy already synced.
       </p>
-      <p>Four features on the free tier do contact third parties, and we want to be precise about them:</p>
+      <h3>On every plan</h3>
       <ul>
         <li>
-          <strong>Map imagery.</strong> The location editor (used to set your home and station
-          locations) and the maps of your past blocks (in the Blocks list, in the block editor as
-          soon as you open a tracked block, and in the full-screen route map) show map imagery
-          served by Esri. Loading it sends Esri the map area being shown, your IP address,
-          OttoMiles’ own map key, and the standard details any app sends with a web request (such as
-          your device and iOS version). Your route line, the pins you save, and your stops are drawn
-          on your iPhone, over the imagery, and their coordinates are never sent. Each map is framed
-          on what it shows, though: a block’s map is fitted to that block’s route, and the location
-          editor opens on your saved home or station, so the tiles requested show Esri the general
-          area a route covered, or the neighbourhood around a saved location. Only the tiles needed
-          to draw the maps you are looking at are requested, plus those for a row about to scroll
-          into view, and any area you pan or zoom to in the full-screen map. Scrolling the Blocks
-          list requests tiles for each block with a map as its row comes into view, and again if it
-          scrolls back (your iPhone may reuse tiles it has already loaded). With Pro, opening a
-          block’s stop list also shows a small map of each stop. For those, your iPhone requests
-          close-up imagery for the whole area the block’s stops covered, rounded out to about a
-          kilometre, all at once, and cuts each stop’s map from it. If that area is too
-          wide, it requests only the part with the most deliveries, and the other stops get no
-          map. Esri sees the area requested, but not where in it you stopped.
+          <strong>Address search.</strong> You can search for your home or a station even when
+          signed out. On iPhone, suggestions come from Apple Maps. After you type at least three
+          characters and pause for about 0.4 seconds, the app sends Apple the text so far.
+          This can include an exact address. Apple also receives a location to rank nearby
+          results. We use your current pin, including one you set with your iPhone’s location,
+          or your saved home if you have no pin. Otherwise we use a default point in the
+          United States. We round the latitude and longitude to the nearest tenth of a degree
+          for the search. Your saved pin keeps its original precision.
         </li>
         <li>
-          <strong>Address search.</strong> Address search is powered by Apple Maps: the address
-          text you type, and a map location used to bias results toward your area, are sent to
-          Apple to return matches.
-        </li>
-        <li>
-          <strong>Place names on your blocks.</strong> The town or neighbourhood names shown on your
-          blocks (for example “Maple Heights · Riverside”) come from Apple’s geocoder. When a
-          block’s map is first needed (its row scrolls into or near view in the Blocks list, or you
-          open the block), your iPhone sends Apple the centre of the grid square each of the block’s
-          stops falls in. The squares are about 1.1 km (0.7 mile) from north to south and a little
-          narrower from east to west. Where Apple names both a neighbourhood and a town for a
-          square, the 8 squares around it are looked up too. Your iPhone never sends a stop’s exact
-          location, the path you drove, or the order of your stops, but Apple does receive a
-          block’s squares together, so it can see roughly which areas you stopped in. Each answer
-          that names a place is kept on your iPhone and reused for later blocks. A square with no
-          name (open land or water), or a lookup that fails, for example while you are offline, is
-          asked again later; once a block’s names are worked out, viewing it again sends nothing.
-          Stops within the home and station locations you have set don’t name places, but the
-          squares around them can still be looked up, as neighbours of another stop’s square or for
-          a stop just outside them. If you haven’t set a home location, stops at home are treated
-          like any other stop. This happens on every tier, only for blocks your account recorded on
-          that iPhone, and only while the iPhone still holds that block’s location log (about 30
-          days). There is no setting to turn it off; the Pro place-lookup setting (Section 5) does
-          not cover it. The names Apple returns are never synced, and we never see them.
+          Opening the editor alone doesn’t start a search on either plan. Typing or choosing a result
+          doesn’t turn on map imagery, automatic place names, stop classification or sync.
         </li>
         <li>
           <strong>Asking Siri “Where was I…?”.</strong> If you ask Siri where you were on a day you
           worked, or run OttoMiles’ “Where Was I” or “Look Up a Day” shortcut, your iPhone sends
           Apple’s geocoder one point for that day: the farthest point from your saved home reached
-          on a GPS-tracked trip, rounded to about 100 metres. Apple returns the town’s name, and
+          on a GPS-tracked trip, rounded to about 100 meters. Apple returns the town’s name, and
           Siri says it along with that day’s stations, hours, miles, and earnings. If you have no
           home location saved, or no GPS-tracked trip that day, nothing is sent. OttoMiles does not
           receive the request and does not save the town name. What Siri and Shortcuts do with the
@@ -245,32 +217,74 @@
         </li>
       </ul>
       <p>
-        OttoMiles adds nothing that identifies you or your account to these requests, and none
-        carries your route. Each reaches the provider with your IP address, as any network request
-        does. They are subject to
-        <a href="https://www.esri.com/en-us/privacy/overview">Esri’s</a> and
-        <a href="https://www.apple.com/legal/privacy/">Apple’s</a> privacy policies respectively.
+        See <a href="https://www.apple.com/legal/privacy/data/en/apple-maps/">Apple Maps and privacy</a>
+        and <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>.
+        Sections 4, 7 and 8 explain account, support and app verification requests.
+      </p>
+
+      <h3>Connected maps with Pro</h3>
+      <p>
+        The Pro screen explains who receives your data before you tap Subscribe or Restore
+        purchases. Completing either action, including starting a free trial, turns on
+        Connected maps for this account on this device unless you turned off Connected maps
+        or Place lookups before. If you got Pro another way, such as a complimentary grant or
+        a purchase on another device, maps stay local until you choose On in
+        <strong>Settings → Connected maps</strong>.
+      </p>
+      <ul>
+        <li>
+          <strong>Map imagery.</strong> Esri receives your IP address, the map area and zoom
+          level, and the app’s map key. This happens when you open the home or station
+          editor, view a block or a full map, scroll past route previews, pan or zoom.
+          The requested images can reveal the area around your home or station, sometimes
+          quite closely. We draw the pin, route and stops on your phone. For the small maps
+          of each stop, your phone requests imagery for the whole area the block’s stops
+          covered, rounded out to about a kilometer, all at once, and cuts each stop’s map
+          from it. If that area is too wide, it requests only the part with the most
+          deliveries, and the other stops get no map. Esri sees the area requested, but not
+          where in it you stopped.
+          Builds without an Esri key use OpenStreetMap for street maps and omit stop imagery.
+        </li>
+        <li>
+          <strong>Automatic place names.</strong> As a route comes into view, your phone can
+          ask Apple for the town or neighborhood names around stops. Apple receives the
+          centers of grid squares about 1 km across, sometimes including the eight surrounding
+          squares. The phone groups requests by stop count and location, independently of
+          visit order. The squares can reveal where a block took you, including areas near
+          home. Only blocks recorded on this phone are eligible. Requests and retries stop
+          when the original log is gone or the 30-day window ends.
+        </li>
+      </ul>
+      <p>
+        Turning off Connected maps, signing out or losing Pro access stops new requests
+        for these images and names. You can still see local route outlines and saved names
+        for your account. Stop classification uses a different setting (Section 5).
+        For provider practices, see
+        <a href="https://www.esri.com/en-us/privacy/overview">Esri</a>,
+        <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap Foundation</a>
+        and <a href="https://www.apple.com/legal/privacy/">Apple</a>.
       </p>
 
       <h2>3. Your device backups</h2>
       <p>
-        Trip and mileage data that OttoMiles stores on your device is included in your device’s
-        own iCloud or computer backups, the same as your other app data. Those backups are held in
-        your Apple account or on your computer, not by OttoMiles. We never receive them.
+        The trip and mileage records on your phone, including location logs, are eligible for
+        iCloud or computer backups. Whether a particular backup contains them depends on your
+        device and backup settings. You control those backups. They do not go to OttoMiles.
       </p>
       <p>
-        Detailed per-trip location logs are kept on the device for 30 days and then removed. Copies
-        already inside an older backup are governed by that backup, not by us.
+        The app normally removes completed drive logs and simplified route lines at startup
+        after 30 days. A separate tracking log also holds GPS points and step counts. It is
+        limited by size, not age, so it can hold older drives. You can clear it in Settings →
+        Tracking status. A backup made earlier can still contain any of these.
       </p>
       <p>
-        To draw a block’s route map, the app keeps a simplified copy of that block’s route on your
-        iPhone. Like the logs, it is removed the first time the app starts after 30 days have
-        passed since the block ended. For each block the app also keeps which grid squares its
-        stops fell in (Section 2), how many stops were in each, the block’s start and end times,
-        and the town and neighbourhood names, along with the names Apple returned for each square
-        it looked up. This place data is kept after the route map is removed, including for blocks
-        you later delete and after you sign out, until you delete the app. It is never synced. Like
-        your other app data, route maps and this place data are included in your device backups.
+        After a route line expires or you sign out, your phone can keep block times, grid
+        squares, stop counts and saved place names. Deleting a block removes these from the
+        phone, along with its route line. Apple’s previous answers, stored by grid square, stay.
+        So do GPS points in the drive log and tracking log, until those logs are removed.
+        These place records do not sync to OttoMiles. Signing out keeps that account’s records
+        on this phone, and its expired route lines are removed the next time you open the app
+        signed in to it.
       </p>
 
       <h2>4. Accounts and OttoMiles Pro</h2>
@@ -283,18 +297,28 @@
         photo with your account.
       </p>
       <p>
-        Signing in does nothing by itself. With an active Pro subscription, the following syncs to
+        Signing in lets us check your Pro status. If you had Pro before, turning off Place
+        lookups still reaches our server. Your records don’t sync without Pro.
+        With active Pro access, the following records sync to
         our servers (Google Cloud, in the United States) so your records are available on every
-        device you sign in on:
+        device you sign in on. This includes records you saved earlier while signed in to the same
+        account without Pro. Records you saved while signed out stay on your phone.
       </p>
       <ul>
         <li>
-          <strong>Blocks and trips:</strong> dates, times, platform, station, miles driven, pay,
-          tips, stop count, notes, the single farthest point reached on each trip, and Otto’s
-          analysis of each stop on a block (Section 5). The raw GPS trace of a drive is never
-          uploaded.
+          <strong>Blocks and trips:</strong> dates, times, platform, station, miles driven, any
+          mileage rate you set, pay, tips, stop count, notes, how long you took to reach the first
+          stop, work through the stops and finish after the last one, the distance to the first
+          stop, how complete the GPS recording was, the exact location of the single point farthest
+          from your home on each trip, and Otto’s analysis of each stop on a block (Section 5).
+          Sync leaves raw GPS traces on the phone.
+          You can separately attach recent driving logs to a support report (Section 7).
         </li>
-        <li><strong>Expenses:</strong> amounts, categories, notes, and receipt photos you attach.</li>
+        <li>
+          <strong>Expenses:</strong> dates, amounts, categories, notes, and receipt photos you
+          attach. We store each photo as your phone gives it to the app, including any date or
+          location saved in it.
+        </li>
         <li>
           <strong>Settings:</strong> your display name, tax settings, vehicle, the home and station
           locations you configured (including their addresses and coordinates), and your
@@ -303,7 +327,7 @@
         </li>
       </ul>
       <p>
-        Only you can read your data. Our access rules are keyed to your account identifier, and
+        Access to synced records in the app is restricted to your account, and
         Google encrypts the data in transit and at rest.
       </p>
 
@@ -317,28 +341,29 @@
       <h3>Stop analysis, synced with your blocks</h3>
       <p>
         For each stop on a block, the synced block records when the stop happened, how long you
-        stayed, whether Otto counted it as a delivery or a personal stop, the kind of place it was
+        stayed, whether Otto or you counted it as a delivery or a personal stop, the kind of place it was
         (a home, a business, a parcel locker, a place drivers usually stop for themselves such as
         a gas station or coffee shop, or unknown), whether it was outside the metro area you live
         and work in (a yes or no worked out on your phone, never which area), and mileage figures
-        for the route around it, such as the extra miles an out-of-the-way stop added. These
-        records contain no coordinates and no addresses. They sync for every Pro block, whether or
+        for the route around it, such as the extra miles an out-of-the-way stop added. It also
+        records which stop was the last delivery, how sure Otto was, and how many times you stopped
+        without leaving the car. These records contain no coordinates and no addresses. They sync for every Pro block, whether or
         not place lookups are on.
       </p>
 
-      <h3>Place lookups: on with Pro, and you can turn them off</h3>
+      <h3>Place lookups for stop classification</h3>
       <p>
         To tell what kind of place each stop was, OttoMiles looks it up with a mapping service.
-        Place lookups are on with Pro, and you can turn them off at any time in Settings. Nothing
-        is sent until you have acknowledged the in-app notice that explains them. Each lookup takes
-        two hops:
+        Place lookups are on with Pro, and you can turn them off at any time in Settings.
+        The app waits until you’ve acknowledged the notice about stop classification.
+        Each lookup involves two requests.
       </p>
       <ul>
         <li>
           <strong>Your iPhone to our server.</strong> The app sends the block’s stops, in the order
           you made them, to our server, linked to your account. For each stop that means a search
           area (one point between where you parked and the farthest point of your walk, plus a radius in
-          metres) and how long you stayed. While we compare this method with the one it replaces,
+          meters) and how long you stayed. While we compare this method with the one it replaces,
           the app also sends the point where you parked. Our server holds all of this only while it
           processes it and does not store it.
         </li>
@@ -359,22 +384,22 @@
         looked-up places.
       </p>
       <p>
-        Turning place lookups off stops all new lookups. That choice syncs to your other devices
-        whenever you are signed in, even if Pro has lapsed, and our server checks it too, refusing
-        lookups for an account that has turned them off. With lookups off, Otto still analyzes your
+        Turning off Place lookups stops new requests to classify your stops. Connected maps
+        and address search work separately (Section 2). With Pro, this choice syncs to your other
+        devices. After Pro lapses, only turning lookups off still syncs. Our server checks the
+        choice too, refusing lookups for an account that has turned them off. With lookups off, Otto still analyzes your
         stops from your iPhone’s motion data, and that analysis still syncs as described above.
-        Results already stored stay with your account until you delete it.
+        Results already stored stay with your account until you delete the block or your account.
+        If you delete a block without Pro, see Section 11.
       </p>
 
-      <h3>Station statistics, combined across drivers</h3>
+      <h3>Station statistics (planned)</h3>
       <p>
-        We combine Pro drivers’ stop analysis into statistics for each delivery station, such as
-        typical stops per block, time per delivery, the mix of homes and businesses, and miles. All
-        subscribers can see them. They are built only from figures like these, never from
-        locations. A station’s statistics are shown only when enough drivers contribute to them,
-        and statistical noise is added so that no single driver’s data can be picked out. Only Pro
-        blocks contribute: free-tier blocks never reach us. Station statistics are never
-        sold.
+        We plan to combine Pro drivers’ stop analysis into statistics for each delivery station,
+        such as typical stops per block and time per delivery. We don’t do this yet. When we do,
+        the statistics will never use locations, will appear only when enough drivers contribute,
+        and will include statistical noise so that no single driver’s data can be picked out. We
+        will never sell them.
       </p>
 
       <h3>What stays on your iPhone</h3>
@@ -382,109 +407,181 @@
         Apart from the place lookups described above, each trip’s farthest point (Section 4), and
         any logs you choose to attach to feedback (Section 7), the precise location of each stop
         and the GPS trace of your drive stay on your iPhone. A block’s route map is drawn on your
-        iPhone from that on-device data, and the town names on it come from Apple’s geocoder
-        (Section 2), so both are available only on the iPhone that recorded the block, or one
-        restored from its backup. The map itself is kept for 30 days (Section 3). The only things
-        that leave your iPhone to make them are the map tiles and the grid squares described in
-        Section 2.
+        iPhone from that on-device data. If you use Connected maps, Section 2 describes
+        the imagery and approximate locations requested to name places. Section 3 explains
+        what the phone keeps after the route expires.
       </p>
       <p>
         Your step counts stay on your iPhone too, on the free tier and with Pro, apart from any in
         the logs you choose to attach to feedback (Section 7). If you allow Motion &amp; Fitness,
         OttoMiles saves how many steps you took and how far you walked during each block it tracks,
-        and shows them in Insights. They are never synced, and deleting the block deletes them. Like
-        your other app data, they are included in your device backups.
+        and shows them in Insights. They are never synced. Deleting the block deletes
+        its saved totals, but step counts in the phone’s logs stay until those logs are removed
+        (Section 3). Like your other app data, they are eligible for your device backups.
       </p>
 
       <h2>6. Purchases</h2>
       <p>
         Pro is sold through Apple’s App Store. Apple processes the payment and holds your billing
-        details; we never see your card, your name, or your Apple ID. When you subscribe, our server
-        receives a signed receipt from Apple that tells us which product you bought and when it
-        expires, and we record that expiry against your account so the app knows you are entitled.
+        details; we never see your card, your name, or your Apple ID. When you subscribe, the app gives
+        Apple a code made from your OttoMiles account ID, so the purchase can be matched to your
+        account. Our server receives a signed receipt that tells us which product you bought and
+        when it expires, and Apple tells our server about renewals and refunds. With your account
+        we keep the expiry, the purchase time, Apple’s ID for the subscription, and whether it was
+        a test purchase.
       </p>
 
-      <h2>7. Diagnostics (both opt-in)</h2>
+      <h2>7. Crash reports and support</h2>
       <h3>Crash reports</h3>
       <p>
-        Crash reporting is off until you turn it on. When enabled, crashes are sent to Firebase
-        Crashlytics with a stack trace, your device model, and iOS version. Crash reports never
-        include location or trip data and are not linked to your account. Google keeps them for 90
-        days.
-      </p>
-      <h3>Feedback and logs</h3>
-      <p>
-        When you send feedback from inside the app, you choose what to attach. What’s included is
-        shown to you before you send: your description, the screenshot (after your edits),
-        tracking diagnostics (permission state, watcher state, last sample, recent arrival,
-        cold-wake flag), and, if you tick “Attach recent logs,” recent app logs, which include your
-        precise location history for recent drives (up to 30 days), the step counts and motion
-        readings (such as walking or driving) from your iPhone’s motion sensors, the tracking
-        actions you took (such as starting or stopping tracking and answering the app’s
-        notifications), and timings such as how long a background sync took, sent only with that
-        report.
-        Every report also carries the app version, device info, and your account identifier. Your
-        email is never included.
+        Sharing is off by default. If the app crashes, a report can be held on your phone.
+        You can send it once, turn on automatic sending, delete it with “Don’t send,”
+        or keep it on your phone with “Not now.” You can change sharing in Settings.
+        If you turn sharing on while a report is held on your phone, that report can be sent
+        right away. This setting covers the app’s own crash reporter. If you use a TestFlight
+        build, Apple also shares crash reports with us, whatever this setting says.
       </p>
       <p>
-        Reports are filed as issues in our private issue tracker (Linear), which only we can read;
-        an attached screenshot is copied into the issue with the report. Reports may be summarized
-        by an AI-assisted triage step (currently Anthropic’s Claude) so we can act on them quickly.
-        Attached log bundles are automatically deleted from
-        our storage after 30 days. Screenshots and the report itself are kept until you ask us to
-        remove them. Deleting your account removes them from our storage, but not the issues
-        already filed in our issue tracker: those stay, with their screenshot, under an account
-        identifier that no longer belongs to any account. Ask us and we will remove them.
+        A report sent to Google’s Firebase Crashlytics can include a stack trace,
+        installation identifiers, the app version, the device model and the iOS version.
+        While automatic sharing is on, the app can also tell Firebase when it starts or when
+        you return to it, even if nothing crashed. That message can include installation and
+        session identifiers, the time, the app version, the device model and the iOS version.
+        For app errors, OttoMiles forwards an error code instead of the original message.
+        We don’t add your OttoMiles account ID or a GPS log to crash reports.
+        <a href="https://firebase.google.com/support/privacy">Google describes its handling
+        of crash reports</a>, including a 90-day retention period before deletion begins.
+      </p>
+
+      <h3>Feedback and attachments</h3>
+      <p>
+        When you send feedback, the report includes your description and category, app
+        version, device information and account ID. Review the selections before sending.
+        You can cancel without sending a report.
+      </p>
+      <ul>
+        <li>
+          <strong>Screenshot.</strong> Shaking the phone can add a screenshot for you to review,
+          edit or remove. The app skips capture on sensitive screens, including account,
+          address, map and trip views.
+        </li>
+        <li>
+          <strong>Tracking diagnostics.</strong> These can include permission and tracking
+          status, the time and accuracy of the last location sample, recent arrival and
+          background activity, and recent error codes. This summary excludes coordinates.
+          It starts on for bug reports. Turn off “Attach tracking diagnostics” to leave it out.
+        </li>
+        <li>
+          <strong>Recent logs.</strong> These can include precise GPS history, step counts,
+          motion readings, tracking actions and timings from up to 30 days of activity
+          recorded under the account sending the report. The app excludes signed-out
+          records and logs it cannot match to that account. Logs can include drives you
+          discarded and blocks you deleted. “Send logs to support”
+          preselects this attachment. Uncheck “Attach recent logs” to leave it out.
+        </li>
+      </ul>
+      <p>
+        We file the report in Linear, our private issue tracker. An attached screenshot
+        and any tracking diagnostics are copied into the issue. Attached logs stay in our
+        storage, and the issue holds a download link to them. Log bundles in our storage become eligible for automatic
+        deletion after 30 days. Deleting your account removes our stored feedback records.
+        An existing Linear issue, with its screenshot and diagnostics, can remain under the
+        former account identifier until you ask us to remove it.
+      </p>
+
+      <h3>Optional AI help routing a report</h3>
+      <p>
+        You can ask Anthropic’s Claude to help route an individual report. This choice
+        starts off for each new report and is independent of attachments. If you check it,
+        Claude receives only the report category, the topic you choose and the platform
+        (iOS or web). Our workflow keeps your message, identifiers, diagnostics, screenshots
+        and logs out of the model input. Leave the box unchecked to use human support alone.
       </p>
 
       <h2>8. Protecting our services</h2>
       <p>
-        To keep bots away from our servers, the app uses Firebase App Check. On iPhone this relies
-        on Apple’s App Attest, which sends Apple a hardware-backed attestation that the app is
-        genuine. It does not identify you.
+        OttoMiles uses Firebase App Check to help verify requests. This check runs when a
+        request to Firebase needs it, such as when you sign in or open the app while signed
+        in. It can involve sending verification information to Apple and Google and sending
+        a token with requests to Firebase.
+        App verification is separate from crash sharing and Pro sync.
+        See <a href="https://firebase.google.com/support/privacy">Firebase’s privacy information</a>.
       </p>
 
       <h2>9. What we don’t do</h2>
       <ul>
-        <li>No analytics or usage-tracking SDKs. We do not know how often you open the app.</li>
-        <li>No advertising, and no tracking across other apps or websites.</li>
-        <li>No selling, renting, or sharing of your personal data with anyone.</li>
-        <li>No use of your data to train models or build profiles.</li>
+        <li>We don’t use Google Analytics to measure how you use the app.</li>
+        <li>We don’t show ads or track you across other apps or websites.</li>
+        <li>We don’t sell or rent your personal data.</li>
+        <li>We don’t use your data to train models or build profiles.</li>
       </ul>
 
       <h2>10. Service providers</h2>
-      <p>The companies that process data on our behalf, and for what:</p>
       <ul>
-        <li><strong>Google (Firebase and Google Cloud):</strong> accounts, cloud storage for Pro, crash reports, App Check. Firebase’s software also sends Google basic technical details (device, operating system, app identifier, and developer platform), never linked to you, which Google uses to measure platform and version adoption.</li>
-        <li><strong>Google Sign-In:</strong> signing in with Google, if you choose it. Google records the permission you grant OttoMiles and may use your IP address to estimate your general location for fraud prevention.</li>
-        <li><strong>Apple:</strong> the App Store and subscriptions, Sign in with Apple, address search, place names on your blocks, the Siri “Where was I?” town lookup, App Attest.</li>
-        <li><strong>Geoapify:</strong> place lookups for Pro (Section 5), unless you turn them off. It receives stop coordinates and search radii only, from our server.</li>
-        <li><strong>Esri:</strong> map imagery in the location editor and on your block maps.</li>
-        <li><strong>Linear, GitHub (Microsoft), and Anthropic:</strong> feedback you choose to send.</li>
-        <li><strong>Cloudflare and GitHub Pages:</strong> serve this website and route our email.</li>
+        <li>
+          <strong>Google (Firebase and Google Cloud)</strong> provides accounts, storage,
+          Pro sync, crash reporting, feedback handling and app verification. Firebase
+          services can process technical details such as device and operating system
+          information, app versions and installation identifiers.
+        </li>
+        <li>
+          <strong>Google Sign-In</strong> handles sign-in if you choose it. Google records
+          the permission you grant and may use your IP address to estimate your general
+          location for fraud prevention.
+        </li>
+        <li>
+          <strong>Apple</strong> handles App Store purchases, Sign in with Apple, address
+          search, automatic place names with Pro, Siri’s town lookup and app verification.
+        </li>
+        <li>
+          <strong>Geoapify</strong> receives stop coordinates and search areas from our server
+          for Pro stop classification when Place lookups is on (Section 5).
+        </li>
+        <li>
+          <strong>Esri</strong> provides Pro map imagery. Builds without an Esri key use
+          <strong>OpenStreetMap</strong> for street maps (Section 2).
+        </li>
+        <li>
+          <strong>Linear</strong> stores support issues. <strong>GitHub Actions</strong>
+          runs the routing workflow and checks permission.
+          <strong>Anthropic</strong> receives the three routing fields only if you choose
+          AI help for that report (Section 7).
+        </li>
+        <li><strong>Cloudflare and GitHub Pages</strong> help serve this site and route our email.</li>
       </ul>
-      <p>We share with each only what that job needs, as described above.</p>
 
       <h2>11. Retention and deletion</h2>
       <ul>
-        <li>Account data (Sections 4 and 5), including stop analysis and place-lookup results, is kept while your account exists. If your Pro subscription lapses, sync stops but your cloud copy is kept so re-subscribing picks up where you left off.</li>
-        <li>Stops sent for place lookups: held only while our server processes them, never stored.</li>
-        <li>Feedback log bundles: deleted after 30 days. Crash reports: 90 days. Other feedback records: until you ask or delete your account; issues already filed in our issue tracker, until you ask (Section 7).</li>
-        <li>Per-trip location logs on your device: 30 days, then removed by the app. The simplified route copies used to draw your block maps: removed the first time the app starts after 30 days from the block’s end.</li>
-        <li>Place data behind your blocks’ place names (grid squares, stop counts, block times, and names): kept on your iPhone until you delete the app, including for deleted blocks and after you sign out; never synced.</li>
+        <li>Account data (Sections 4 and 5), including stop analysis and place-lookup results, is kept while your account exists, unless you delete a block. If your Pro subscription lapses, sync stops but your cloud copy is kept so re-subscribing picks up where you left off.</li>
+        <li>If you delete a block while you have Pro, we delete its synced copy, its trip and its
+          place-lookup results. We keep only its ID and the time it was deleted, so another device
+          can’t bring it back. Without Pro, all of these stay on our servers until sync
+          resumes on the device you deleted the block from, or you delete your account.</li>
+        <li>Our server holds stop coordinates only while it processes place lookups.</li>
+        <li>Feedback log bundles become eligible for deletion after 30 days. Google begins
+          deleting crash reports after 90 days. We keep other feedback records until you
+          ask for removal or delete your account. Linear issues remain until you ask for
+          removal (Section 7).</li>
+        <li>The app normally removes completed drive logs and route lines at startup
+          after 30 days. The separate tracking log is limited by size, not age. Section 3
+          covers both, and device backups.</li>
+        <li>Apple’s previous place-name answers stay on this phone after you delete a block or
+          sign out. They do not sync (Section 3).</li>
       </ul>
       <p>
         To delete your account, open the app and go to Settings → Account → Delete account. This
         removes your Firebase account, all synced data, receipt photos, your entitlement record, and
         the feedback records in our storage, and, if you sign in with Apple, revokes OttoMiles’
-        access to your Apple ID. The records on your iPhone stay there, and the app keeps working
+        access to your Apple ID. If Apple ever refunded or revoked your subscription, we keep Apple’s
+        ID for that subscription and the date, without your account ID, so an old receipt can’t be
+        used again. The records on your iPhone stay there, and the app keeps working
         without an account. Deleting your account does not cancel an App Store subscription; cancel
         it in your Apple ID’s subscription settings. You can also email
         <a href="mailto:privacy@ottomiles.app">privacy@ottomiles.app</a> from the address on your
-        account, and we will do the same within 30 days and confirm by email. Issues already filed
-        in our issue tracker are kept until you ask us to remove them (Section 7). Station
-        statistics already computed (Section 5) are aggregate figures that contain none of your
-        records, so they are not recalculated. You can also ask for a copy of your data or a
+        account. We will delete the same data within 30 days and confirm by email. We can’t revoke
+        Sign in with Apple for you by email, but you can remove OttoMiles in your iPhone’s Sign in
+        with Apple settings. Issues already filed in our issue tracker are kept until you ask us to
+        remove them (Section 7). You can also ask for a copy of your data or a
         correction by email.
       </p>
 
