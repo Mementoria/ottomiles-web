@@ -144,7 +144,7 @@
       </nav>
 
       <h1>Privacy Policy</h1>
-      <p class="meta">Last updated December 17, 2026</p>
+      <p class="meta">Last updated December 25, 2026</p>
 
       <div class="callout">
         <p>
@@ -234,8 +234,12 @@
           level, and the app’s map key. This happens when you open the home or station
           editor, view a block or a full map, scroll past route previews, pan or zoom.
           The requested images can reveal the area around your home or station, sometimes
-          quite closely. We draw the pin, route and stops on your phone. For stop previews,
-          your phone requests a grid of images covering the stops and crops the images locally.
+          quite closely. We draw the pin, route and stops on your phone. For the small maps
+          of each stop, your phone requests imagery for the whole area the block’s stops
+          covered, rounded out to about a kilometer, all at once, and cuts each stop’s map
+          from it. If that area is too wide, it requests only the part with the most
+          deliveries, and the other stops get no map. Esri sees the area requested, but not
+          where in it you stopped.
           Builds without an Esri key use OpenStreetMap for street maps and omit stop imagery.
         </li>
         <li>
@@ -320,10 +324,11 @@
         For each stop on a block, the synced block records when the stop happened, how long you
         stayed, whether Otto counted it as a delivery or a personal stop, the kind of place it was
         (a home, a business, a parcel locker, a place drivers usually stop for themselves such as
-        a gas station or coffee shop, or unknown), and mileage figures for the route around
-        it, such as the extra miles an out-of-the-way stop added. These records contain no
-        coordinates and no addresses. They sync for every Pro block, whether or not place lookups
-        are on.
+        a gas station or coffee shop, or unknown), whether it was outside the metro area you live
+        and work in (a yes or no worked out on your phone, never which area), and mileage figures
+        for the route around it, such as the extra miles an out-of-the-way stop added. These
+        records contain no coordinates and no addresses. They sync for every Pro block, whether or
+        not place lookups are on.
       </p>
 
       <h3>Place lookups for stop classification</h3>
@@ -386,6 +391,13 @@
         iPhone from that on-device data. If you use Connected maps, Section 2 describes
         the imagery and approximate locations requested to name places. Section 3 explains
         what the phone keeps after the route expires.
+      </p>
+      <p>
+        Your step counts stay on your iPhone too, on the free tier and with Pro, apart from any in
+        the logs you choose to attach to feedback (Section 7). If you allow Motion &amp; Fitness,
+        OttoMiles saves how many steps you took and how far you walked during each block it tracks,
+        and shows them in Insights. They are never synced, and deleting the block deletes them. Like
+        your other app data, they are included in your device backups.
       </p>
 
       <h2>6. Purchases</h2>
